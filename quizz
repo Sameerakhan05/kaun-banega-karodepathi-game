@@ -1,0 +1,44 @@
+questions=[
+    ["which language is used to create facebook?","python","javascript","java","c",2],
+["What does AI stand for?","ArtificialInput","ArtificialIntelligencec" ,
+ "AutomatedIntegrationd", "Advanced Internet",2],
+["Who is known as the Father of AI?","Alan Turing","Elon Musk","John McCarthy","Bill Gates",3],
+["Which language is most commonly used in AI today?","Python","C","HTML","PHP",1],
+["Which of these is an AI assistant?","Siri","Alexa","Google Assistant","All of the above",4],
+["Which company developed AlphaGo?","IBM","Google DeepMind","OpenAI","Microsoft",2],
+["Which AI system defeated Garry Kasparov in chess?","AlphaGo","Watson","Deep Blue","GPT",3],
+["Which of these is a branch of AI?","Machine Learning","Database Systems","Web","c",1],
+["What does NLP stand for in AI?","Natural Logic Processing","Neural Language Programming",
+ "Natural Language Processing","Numeric Logic Processing",3],
+["Which AI system by IBM won Jeopardy?","AlphaZero","Watson","DeepMind","Siri",2],
+["Which type of AI is designed to do one specific task?","General AI","Narrow AI","Super AI","Strong AI",2],
+["Which AI application is used for self-driving cars?","Computer Vision",
+ "Word Processing","Data Entry","Gaming",1],
+["Which of these is NOT an AI technology?","Neural Networks","Blockchain",
+ "Expert Systems","Reinforcement Learning",2],
+["Which is an example of AI in daily life?","YouTube recommendations",
+ "Bicycle riding","Cooking manually","Washing clothes",1],
+["Which company created ChatGPT?","Google","OpenAI","Microsoft","Apple",2]
+
+]
+levels=[1000,2000,3000,5000,10000,20000,40000,80000,100000,320000,440000,1250000,2300000,5000000,10000000]
+money=0
+for i in range(0,len(questions)):
+    question=questions[i]
+    print(f"question for RS.{levels[i]}")
+    print(f"a.{question[1]}     b.{question[2]}")
+    print(f"c.{question[3]}     d.{question[4]}")
+    reply=int(input("enter your answer(1-4):"))
+    if(reply==question[-1]):
+        print(f"correct answer,you have won RS.{levels[i]}")
+        if(i==4):
+            money=10000
+        elif(i==9):
+            money=320000
+        elif(i==14):
+            money=10000000
+
+    else:
+        print("wrong answer!")
+        break
+print(f"your take home {money}")
